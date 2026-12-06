@@ -81,29 +81,6 @@ The datasets are connected through relationships to create an integrated data mo
 ## 🎯 Key Takeaway
 By analyzing appointments, treatments, hospital operations, and financial performance, this project demonstrates how Power BI can transform synthetic healthcare data into meaningful insights that support operational efficiency and better patient care.
 
-## 📁 Project Structure
-```text
-Hospital-Analytics-PowerBI-Dashboard/
-│
-├── Dataset/
-│   ├── appointments.csv
-│   ├── patients.csv
-│   ├── doctors.csv
-│   ├── treatments.csv
-│   └── billing.csv
-│
-├── Dashboard/
-│   └── Hospital_Analytics.pbix
-│
-├── Screenshots/
-│   ├── Executive_Overview.png
-│   ├── Detailed_Analysis.png
-│   └── Insights_Recommendations.png
-│
-├── Modern_Healthcare_Analytics_Theme.json
-└── README.md
-```
-
 ## 🖼️ Dashboard Preview
 
 ### 📌 1. Executive Overview
