@@ -1,19 +1,17 @@
 # 🏥 Hospital Analytics Dashboard | Power BI
 
-\<p align="center">   \<strong>An Interactive Healthcare Data Analytics Project\</strong> \</p>
+**An Interactive Healthcare Data Analytics Project**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Power%20Query-Data%20Cleaning-217346?style=for-the-badge](https://img.shields.io/badge/Power%20Query-Data%20Cleaning-217346?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DAX-Data%20Analysis-0078D4?style=for-the-badge](https://img.shields.io/badge/DAX-Data%20Analysis-0078D4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Data-Synthetic-orange?style=for-the-badge](https://img.shields.io/badge/Data-Synthetic-orange?style=for-the-badge)" /> \</p>
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Cleaning-217346?style=for-the-badge) ![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-0078D4?style=for-the-badge) ![Synthetic Data](https://img.shields.io/badge/Data-Synthetic-orange?style=for-the-badge)
 
 ## 📌 Project Overview
-
 The **Hospital Analytics Dashboard** is an interactive Power BI project developed to analyze hospital operations, patient appointments, treatment costs, and financial performance.
 
 The objective is to transform healthcare-related data into meaningful insights that help understand hospital performance, identify improvement opportunities, and support better data-driven decisions.
 
-> **Note:** This project uses synthetic data created for learning and analytical purposes. It does not contain actual patient or hospital records.
+**Note:** This project uses synthetic data created for learning and analytical purposes. It does not contain actual patient or hospital records.
 
 ## 🎯 Project Objectives
-
 - Analyze overall hospital performance using key performance indicators (KPIs).
 - Track patient appointments, completed visits, cancellations, and no-shows.
 - Evaluate doctor-wise and branch-wise appointment performance.
@@ -22,33 +20,30 @@ The objective is to transform healthcare-related data into meaningful insights t
 - Identify operational challenges and provide actionable recommendations.
 
 ## 🛠️ Tools & Technologies
-
-| Tool                | Purpose                                 |
-| ------------------- | --------------------------------------- |
+| Tool | Purpose |
+|---|---|
 | 📊 Power BI Desktop | Dashboard development and visualization |
-| 🔄 Power Query      | Data cleaning and transformation        |
-| 📐 DAX              | Measures, calculations, and KPIs        |
-| 🗂️ Data Modeling   | Relationships between tables            |
-| 📁 CSV Files        | Source datasets                         |
+| 🔄 Power Query | Data cleaning and transformation |
+| 📐 DAX | Measures, calculations, and KPIs |
+| 🗂️ Data Modeling | Relationships between tables |
+| 📁 CSV Files | Source datasets |
 
 ## 📂 Dataset Description
-
 This project uses five synthetic CSV datasets:
 
-| Dataset         | Description                            |
-| --------------- | -------------------------------------- |
+| Dataset | Description |
+|---|---|
 | 📅 Appointments | Patient appointment details and status |
-| 👥 Patients     | Patient information                    |
-| 🩺 Doctors      | Doctor details                         |
-| 💊 Treatments   | Treatment information and costs        |
-| 💰 Billing      | Billing amounts and payment status     |
+| 👥 Patients | Patient information |
+| 🩺 Doctors | Doctor details |
+| 💊 Treatments | Treatment information and costs |
+| 💰 Billing | Billing amounts and payment status |
 
 The datasets are connected through relationships to create an integrated data model for analysis.
 
 ## 📊 Dashboard Pages
 
 ### 1️⃣ Executive Overview
-
 - Total Appointments
 - Completed Appointments
 - Completion Rate
@@ -57,7 +52,6 @@ The datasets are connected through relationships to create an integrated data mo
 - Overall hospital performance and appointment trends
 
 ### 2️⃣ Detailed Analysis
-
 - Appointment status analysis
 - Doctor-wise performance
 - Branch-wise appointment distribution
@@ -65,7 +59,6 @@ The datasets are connected through relationships to create an integrated data mo
 - Billing and payment status analysis
 
 ### 3️⃣ Insights & Recommendations
-
 - Key findings from the analysis
 - Identification of operational and financial challenges
 - Recommendations to reduce missed appointments
@@ -73,7 +66,6 @@ The datasets are connected through relationships to create an integrated data mo
 - Resource allocation and performance monitoring recommendations
 
 ## 💡 Key Insights
-
 - Appointment status analysis helps identify opportunities to reduce missed and cancelled visits.
 - Doctor-wise analysis provides visibility into appointment distribution and workload.
 - Branch-wise analysis helps understand patient demand across hospital locations.
@@ -81,18 +73,15 @@ The datasets are connected through relationships to create an integrated data mo
 - Payment status analysis highlights opportunities to improve collection efficiency.
 
 ## 🚀 Recommendations
-
 - 📅 Send timely reminders to patients to reduce missed appointments.
 - 💰 Follow up on pending and failed payments to improve collection efficiency.
 - 🩺 Allocate doctors and resources based on appointment demand.
 - 📈 Monitor hospital performance regularly to support better decision-making.
 
 ## 🎯 Key Takeaway
-
 By analyzing appointments, treatments, hospital operations, and financial performance, this project demonstrates how Power BI can transform synthetic healthcare data into meaningful insights that support operational efficiency and better patient care.
 
 ## 📁 Project Structure
-
 ```text
 Hospital-Analytics-PowerBI-Dashboard/
 │
@@ -117,18 +106,13 @@ Hospital-Analytics-PowerBI-Dashboard/
 
 ## 🖼️ Dashboard Preview
 
-### 📌 Executive Overview
+### 📌 1. Executive Overview
+![Executive Overview]<img width="1316" height="728" alt="Screenshot 2026-12-06 143547" src="https://github.com/user-attachments/assets/7dd98a43-a476-4968-bdf8-58e4b05c04da" />
 
 
-
-### 📌 Detailed Analysis
-
-
-
-### 📌 Insights & Recommendations
+### 📌 2. Detailed Analysis
+![Detailed Analysis]<img width="1352" height="727" alt="Screenshot 2026-12-06 143650" src="https://github.com/user-attachments/assets/1c1d066c-acec-4cd9-b5be-e8a55d804e34" />
 
 
-
-## ⚠️ Disclaimer
-
-The datasets used in this project are synthetic and intended only for educational, practice, and demonstration purposes. The analysis and insights are based on the sample data and should not be considered actual hospital performance results.
+### 📌 3. Insights & Recommendations
+![Insights & Recommendations]<img width="1312" height="727" alt="Screenshot 2026-12-06 143722" src="https://github.com/user-attachments/assets/70728e35-7204-4930-81cd-e41a6d162dd1" />
