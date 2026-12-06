@@ -1,0 +1,19 @@
+{
+  "name": "Modern Healthcare Analytics",
+  "dataColors": [
+    "#159A9C",
+    "#17324D",
+    "#57B8B2",
+    "#6C8EBF",
+    "#E76F51",
+    "#D9A441",
+    "#8DA9C4",
+    "#7A9E7E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17324D",
+  "tableAccent": "#159A9C",
+  "good": "#299764",
+  "neutral": "#D9A441",
+  "bad": "#D45B5B"
+}
