@@ -107,12 +107,12 @@ Hospital-Analytics-PowerBI-Dashboard/
 ## 🖼️ Dashboard Preview
 
 ### 📌 1. Executive Overview
-![Executive Overview]<img width="1316" height="728" alt="Screenshot 2026-12-06 143547" src="https://github.com/user-attachments/assets/7dd98a43-a476-4968-bdf8-58e4b05c04da" />
+[Executive Overview]<img width="1316" height="728" alt="Screenshot 2026-12-06 143547" src="https://github.com/user-attachments/assets/7dd98a43-a476-4968-bdf8-58e4b05c04da" />
 
 
 ### 📌 2. Detailed Analysis
-![Detailed Analysis]<img width="1352" height="727" alt="Screenshot 2026-12-06 143650" src="https://github.com/user-attachments/assets/1c1d066c-acec-4cd9-b5be-e8a55d804e34" />
+[Detailed Analysis]<img width="1352" height="727" alt="Screenshot 2026-12-06 143650" src="https://github.com/user-attachments/assets/1c1d066c-acec-4cd9-b5be-e8a55d804e34" />
 
 
 ### 📌 3. Insights & Recommendations
-![Insights & Recommendations]<img width="1312" height="727" alt="Screenshot 2026-12-06 143722" src="https://github.com/user-attachments/assets/70728e35-7204-4930-81cd-e41a6d162dd1" />
+[Insights & Recommendations]<img width="1312" height="727" alt="Screenshot 2026-12-06 143722" src="https://github.com/user-attachments/assets/70728e35-7204-4930-81cd-e41a6d162dd1" />
